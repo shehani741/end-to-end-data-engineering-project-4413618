@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: raw_data
+    database: big-star-collectibles-518508
+    schema: raw_data
+    tables:
+      - name: customers
+      - name: orders
+      - name: order_items
+      - name: products
